@@ -1,0 +1,14 @@
+@"
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.vscode/
+.idea/
+*.log
+data/models/*
+!data/models/.gitkeep
+data/results/*
+!data/results/.gitkeep
+"@ | Set-Content .gitignore -Encoding utf8
