@@ -1,5 +1,4 @@
-@"
-.venv/
+﻿.venv/
 venv/
 __pycache__/
 *.py[cod]
@@ -11,4 +10,3 @@ data/models/*
 !data/models/.gitkeep
 data/results/*
 !data/results/.gitkeep
-"@ | Set-Content .gitignore -Encoding utf8
