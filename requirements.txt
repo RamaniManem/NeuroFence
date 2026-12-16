@@ -1,5 +1,4 @@
-@"
-torch
+﻿torch
 transformers
 safetensors
 numpy
@@ -7,4 +6,3 @@ pandas
 matplotlib
 PyQt6
 reportlab
-"@ | Set-Content requirements.txt -Encoding utf
